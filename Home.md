@@ -1,4 +1,5 @@
 Welcome to the Madrigal wiki!
+
 [Component Hierarchy](https://github.com/OObadare/Madrigal/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/OObadare/Madrigal/wiki/Datbase-Schema)
