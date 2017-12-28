@@ -6,27 +6,27 @@ playlists:{
        id: 1, 
        title: "Rainy Day Rock", 
        description: "Rock out when it's wet out - a playlist",
-       dj_id: 12,
-       user_likes: [2, 5, 7, 8],
-       track_list: [399, 527, 5...],
+       djId: 12,
+       userLikes: [2, 5, 7, 8],
+       trackIds: [399, 527, 5...],
    }
    2: {
        id: 2,
        title: "Volt Tackle!",
        description: "A playlist for our favorite electric mouse tho",
-       dj_id: 52, 
-       user_likes: [2, 17, 4],
-       track_list: [212, 5902, 12], 
+       djId: 52, 
+       userLikes: [2, 17, 4],
+       trackIds: [212, 5902, 12], 
    }
 }
 users: {
   11: {
      id: 11,
-     username: WryWren,
-     image_url: whateverimgur.com 
-     made_playlists: [5, 9, 23],
-     liked_playlists: [39, 82, 45, 7],
-     favorite_tracks: [9, 200, 512]
+     userName: WryWren,
+     imageUrl: whateverimgur.com 
+     madePlaylists: [5, 9, 23],
+     likedPlaylists: [39, 82, 45, 7],
+     favoriteTracks: [9, 200, 512]
   }
 },
 ui: {
