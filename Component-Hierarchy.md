@@ -7,13 +7,11 @@
 
 
 **NowPlaying(?)**
-* Route: /#/playlist/id(?)
 * State: track, volume(?)
 
 **Session**
 
 * SessionFormContainer + SessionForm
-  * Route: /#/login and /#/signup
   * State: errors.login
 
 
@@ -21,12 +19,10 @@
 
 * PlaylistSearchContainer + PlaylistSearchInput 
 * PlaylistIndex
-  * Route: /#/playlists 
   * State: tag, ui
 
 **LikedPlaylists**
 * PlaylistContainer + PlaylistIndex
-  * route: /#/playlists 
   * State: playlist[:id], ui
 
 **Playlist Upload** 
