@@ -32,6 +32,8 @@ users: {
 ui: {
      loading: true/false,
      playing: true/false, 
+     errors: errors,
+     dropdown: toggle/untoggle
 },
 errors: {
      login: ["bad authentication"],
