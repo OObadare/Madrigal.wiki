@@ -7,7 +7,7 @@
 
 
 **NowPlaying(?)**
-* State: track, volume(?)
+
 
 **Session**
 
@@ -19,11 +19,11 @@
 
 * PlaylistSearchContainer + PlaylistSearchInput 
 * PlaylistIndex
-  * State: tag, ui
+
 
 **LikedPlaylists**
 * PlaylistContainer + PlaylistIndex
-  * State: playlist[:id], ui
+
 
 **Playlist Upload** 
 * ListParamsContainer 
