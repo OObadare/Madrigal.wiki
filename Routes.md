@@ -24,7 +24,7 @@
 
 ***Likes***
 * POST /api/users/likes - Like a Playlist
-*DELETE /api/users/likes/:id - Remove Like
+* DELETE /api/users/likes/:id - Remove Like
 
 
 
