@@ -6,13 +6,12 @@
   * footer?
 
 
-**NowPlaying(?)**
+**NowPlaying**
 
 
 **Session**
 
 * SessionFormContainer + SessionForm
-  * State: errors.login
 
 
 **PlaylistSearch**
