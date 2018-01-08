@@ -17,6 +17,8 @@
 |id | integer | not null, primary key|
 |title| string | not null|
 |user_id | integer | not null|
+|image_location| string | not null|
+|description | string | |
 
 * user_id references users
 
